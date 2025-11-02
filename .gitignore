@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.env.*
+.venv/
+.venv
+venv/
+# Virtualenv
+.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Local data
+instance/
